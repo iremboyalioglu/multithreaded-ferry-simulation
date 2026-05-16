@@ -1,0 +1,540 @@
+[Time 9] Simulation started. Ferry initial side = B
+[Time 40] TRUCK-2 created (origin = B, units = 3)
+[Time 41] CAR-11 created (origin = B, units = 1)
+[Time 41] MINIBUS-6 created (origin = B, units = 2)
+[Time 41] MINIBUS-7 created (origin = B, units = 2)
+[Time 41] TRUCK-3 created (origin = A, units = 3)
+[Time 42] CAR-5 created (origin = B, units = 1)
+[Time 43] CAR-1 created (origin = B, units = 1)
+[Time 43] CAR-3 created (origin = A, units = 1)
+[Time 43] CAR-8 created (origin = B, units = 1)
+[Time 43] MINIBUS-3 created (origin = B, units = 2)
+[Time 43] CAR-10 created (origin = A, units = 1)
+[Time 44] CAR-6 created (origin = A, units = 1)
+[Time 44] MINIBUS-9 created (origin = A, units = 2)
+[Time 44] TRUCK-1 created (origin = B, units = 3)
+[Time 44] TRUCK-7 created (origin = A, units = 3)
+[Time 45] TRUCK-6 created (origin = B, units = 3)
+[Time 45] TRUCK-4 created (origin = B, units = 3)
+[Time 45] CAR-4 created (origin = B, units = 1)
+[Time 45] CAR-12 created (origin = B, units = 1)
+[Time 46] MINIBUS-8 created (origin = B, units = 2)
+[Time 46] MINIBUS-1 created (origin = B, units = 2)
+[Time 46] TRUCK-8 created (origin = B, units = 3)
+[Time 46] MINIBUS-5 created (origin = A, units = 2)
+[Time 46] CAR-9 created (origin = A, units = 1)
+[Time 47] MINIBUS-2 created (origin = B, units = 2)
+[Time 47] TRUCK-5 created (origin = A, units = 3)
+[Time 47] MINIBUS-4 created (origin = A, units = 2)
+[Time 48] MINIBUS-10 created (origin = A, units = 2)
+[Time 48] CAR-7 created (origin = A, units = 1)
+[Time 48] CAR-2 created (origin = B, units = 1)
+[Time 50] TRUCK-2 is waiting for toll on Side B
+[Time 51] TRUCK-2 entered toll on Side B
+[Time 51] CAR-11 is waiting for toll on Side B
+[Time 51] CAR-11 entered toll on Side B
+[Time 52] MINIBUS-6 is waiting for toll on Side B
+[Time 52] MINIBUS-7 is waiting for toll on Side B
+[Time 53] TRUCK-3 is waiting for toll on Side A
+[Time 53] TRUCK-3 entered toll on Side A
+[Time 54] CAR-5 is waiting for toll on Side B
+[Time 54] CAR-1 is waiting for toll on Side B
+[Time 55] CAR-3 is waiting for toll on Side A
+[Time 55] CAR-3 entered toll on Side A
+[Time 55] CAR-8 is waiting for toll on Side B
+[Time 56] MINIBUS-3 is waiting for toll on Side B
+[Time 56] CAR-10 is waiting for toll on Side A
+[Time 57] CAR-6 is waiting for toll on Side A
+[Time 58] MINIBUS-9 is waiting for toll on Side A
+[Time 58] TRUCK-1 is waiting for toll on Side B
+[Time 59] TRUCK-7 is waiting for toll on Side A
+[Time 59] TRUCK-6 is waiting for toll on Side B
+[Time 60] TRUCK-4 is waiting for toll on Side B
+[Time 61] CAR-4 is waiting for toll on Side B
+[Time 61] CAR-12 is waiting for toll on Side B
+[Time 62] MINIBUS-8 is waiting for toll on Side B
+[Time 62] MINIBUS-1 is waiting for toll on Side B
+[Time 63] TRUCK-8 is waiting for toll on Side B
+[Time 63] MINIBUS-5 is waiting for toll on Side A
+[Time 64] CAR-9 is waiting for toll on Side A
+[Time 64] MINIBUS-2 is waiting for toll on Side B
+[Time 65] TRUCK-5 is waiting for toll on Side A
+[Time 65] MINIBUS-4 is waiting for toll on Side A
+[Time 66] MINIBUS-10 is waiting for toll on Side A
+[Time 66] CAR-7 is waiting for toll on Side A
+[Time 67] CAR-2 is waiting for toll on Side B
+[Time 125] CAR-11 exited toll on Side B
+[Time 126] CAR-11 joined queue on Side B (queue length = 1)
+[Time 126] MINIBUS-6 entered toll on Side B
+[Time 126] CAR-11 started boarding on Side B
+[Time 127] TRUCK-3 exited toll on Side A
+[Time 128] TRUCK-3 joined queue on Side A (queue length = 1)
+[Time 128] CAR-10 entered toll on Side A
+[Time 145] TRUCK-2 exited toll on Side B
+[Time 145] TRUCK-2 joined queue on Side B (queue length = 1)
+[Time 145] MINIBUS-7 entered toll on Side B
+[Time 157] CAR-3 exited toll on Side A
+[Time 158] CAR-3 joined queue on Side A (queue length = 2)
+[Time 158] CAR-6 entered toll on Side A
+[Time 179] Ferry loaded CAR-11 (current load = 1/20)
+[Time 179] TRUCK-2 started boarding on Side B
+[Time 210] MINIBUS-7 exited toll on Side B
+[Time 210] MINIBUS-7 joined queue on Side B (queue length = 1)
+[Time 210] CAR-5 entered toll on Side B
+[Time 217] CAR-6 exited toll on Side A
+[Time 217] CAR-6 joined queue on Side A (queue length = 3)
+[Time 218] MINIBUS-9 entered toll on Side A
+[Time 225] CAR-10 exited toll on Side A
+[Time 225] CAR-10 joined queue on Side A (queue length = 4)
+[Time 225] TRUCK-7 entered toll on Side A
+[Time 236] Ferry loaded TRUCK-2 (current load = 4/20)
+[Time 236] MINIBUS-7 started boarding on Side B
+[Time 246] MINIBUS-6 exited toll on Side B
+[Time 246] MINIBUS-6 joined queue on Side B (queue length = 1)
+[Time 246] CAR-1 entered toll on Side B
+[Time 274] MINIBUS-9 exited toll on Side A
+[Time 274] MINIBUS-9 joined queue on Side A (queue length = 5)
+[Time 274] MINIBUS-5 entered toll on Side A
+[Time 288] CAR-5 exited toll on Side B
+[Time 288] CAR-5 joined queue on Side B (queue length = 2)
+[Time 288] CAR-8 entered toll on Side B
+[Time 313] Ferry loaded MINIBUS-7 (current load = 6/20)
+[Time 313] MINIBUS-6 started boarding on Side B
+[Time 316] CAR-1 exited toll on Side B
+[Time 316] MINIBUS-3 entered toll on Side B
+[Time 316] CAR-1 joined queue on Side B (queue length = 2)
+[Time 327] TRUCK-7 exited toll on Side A
+[Time 327] TRUCK-7 joined queue on Side A (queue length = 6)
+[Time 327] CAR-9 entered toll on Side A
+[Time 346] Ferry loaded MINIBUS-6 (current load = 8/20)
+[Time 347] CAR-5 started boarding on Side B
+[Time 348] CAR-8 exited toll on Side B
+[Time 348] CAR-8 joined queue on Side B (queue length = 2)
+[Time 348] TRUCK-1 entered toll on Side B
+[Time 364] CAR-9 exited toll on Side A
+[Time 364] CAR-9 joined queue on Side A (queue length = 7)
+[Time 364] TRUCK-5 entered toll on Side A
+[Time 365] MINIBUS-5 exited toll on Side A
+[Time 365] MINIBUS-4 entered toll on Side A
+[Time 365] MINIBUS-5 joined queue on Side A (queue length = 8)
+[Time 381] Ferry loaded CAR-5 (current load = 9/20)
+[Time 382] CAR-1 started boarding on Side B
+[Time 401] MINIBUS-3 exited toll on Side B
+[Time 401] MINIBUS-3 joined queue on Side B (queue length = 2)
+[Time 401] TRUCK-6 entered toll on Side B
+[Time 405] TRUCK-5 exited toll on Side A
+[Time 405] TRUCK-5 joined queue on Side A (queue length = 9)
+[Time 405] MINIBUS-10 entered toll on Side A
+[Time 421] Ferry loaded CAR-1 (current load = 10/20)
+[Time 421] CAR-8 started boarding on Side B
+[Time 434] TRUCK-1 exited toll on Side B
+[Time 434] TRUCK-1 joined queue on Side B (queue length = 2)
+[Time 434] TRUCK-4 entered toll on Side B
+[Time 448] Ferry loaded CAR-8 (current load = 11/20)
+[Time 448] MINIBUS-3 started boarding on Side B
+[Time 472] MINIBUS-10 exited toll on Side A
+[Time 473] MINIBUS-10 joined queue on Side A (queue length = 10)
+[Time 473] CAR-7 entered toll on Side A
+[Time 480] MINIBUS-4 exited toll on Side A
+[Time 480] Ferry loaded MINIBUS-3 (current load = 13/20)
+[Time 480] MINIBUS-4 joined queue on Side A (queue length = 11)
+[Time 481] TRUCK-1 started boarding on Side B
+[Time 518] TRUCK-4 exited toll on Side B
+[Time 518] TRUCK-4 joined queue on Side B (queue length = 1)
+[Time 518] CAR-4 entered toll on Side B
+[Time 522] TRUCK-6 exited toll on Side B
+[Time 522] TRUCK-6 joined queue on Side B (queue length = 2)
+[Time 522] CAR-12 entered toll on Side B
+[Time 527] Ferry loaded TRUCK-1 (current load = 16/20)
+[Time 528] TRUCK-4 started boarding on Side B
+[Time 559] CAR-7 exited toll on Side A
+[Time 560] CAR-7 joined queue on Side A (queue length = 12)
+[Time 561] CAR-12 exited toll on Side B
+[Time 562] CAR-12 joined queue on Side B (queue length = 2)
+[Time 562] MINIBUS-8 entered toll on Side B
+[Time 573] CAR-4 exited toll on Side B
+[Time 573] CAR-4 joined queue on Side B (queue length = 3)
+[Time 573] MINIBUS-1 entered toll on Side B
+[Time 574] Ferry loaded TRUCK-4 (current load = 19/20)
+[Time 575] Ferry departed from Side B to Side A (load = 19, waitingA = 12, waitingB = 3)
+[Time 624] MINIBUS-8 exited toll on Side B
+[Time 625] MINIBUS-8 joined queue on Side B (queue length = 4)
+[Time 625] TRUCK-8 entered toll on Side B
+[Time 661] MINIBUS-1 exited toll on Side B
+[Time 661] MINIBUS-1 joined queue on Side B (queue length = 5)
+[Time 661] MINIBUS-2 entered toll on Side B
+[Time 721] TRUCK-8 exited toll on Side B
+[Time 721] TRUCK-8 joined queue on Side B (queue length = 6)
+[Time 721] CAR-2 entered toll on Side B
+[Time 731] MINIBUS-2 exited toll on Side B
+[Time 732] MINIBUS-2 joined queue on Side B (queue length = 7)
+[Time 805] CAR-2 exited toll on Side B
+[Time 805] CAR-2 joined queue on Side B (queue length = 8)
+[Time 1140] Ferry arrived at Side A (unloading 10 vehicles)
+[Time 1178] CAR-11 unloaded on Side A
+[Time 1205] TRUCK-2 unloaded on Side A
+[Time 1268] MINIBUS-7 unloaded on Side A
+[Time 1332] MINIBUS-6 unloaded on Side A
+[Time 1412] CAR-5 unloaded on Side A
+[Time 1475] CAR-1 unloaded on Side A
+[Time 1516] CAR-11 is trying to return from Side A to Side B
+[Time 1516] CAR-11 is waiting for toll on Side A
+[Time 1516] CAR-11 entered toll on Side A
+[Time 1516] TRUCK-2 is trying to return from Side A to Side B
+[Time 1516] TRUCK-2 is waiting for toll on Side A
+[Time 1516] TRUCK-2 entered toll on Side A
+[Time 1546] CAR-8 unloaded on Side A
+[Time 1601] TRUCK-2 exited toll on Side A
+[Time 1601] MINIBUS-6 is trying to return from Side A to Side B
+[Time 1601] MINIBUS-6 is waiting for toll on Side A
+[Time 1601] MINIBUS-6 entered toll on Side A
+[Time 1601] TRUCK-2 joined queue on Side A (queue length = 13)
+[Time 1616] MINIBUS-3 unloaded on Side A
+[Time 1633] CAR-11 exited toll on Side A
+[Time 1633] CAR-11 joined queue on Side A (queue length = 14)
+[Time 1658] TRUCK-1 unloaded on Side A
+[Time 1709] TRUCK-4 unloaded on Side A
+[Time 1709] Unloading complete. Boarding opened on Side A
+[Time 1709] TRUCK-3 started boarding on Side A
+[Time 1711] MINIBUS-6 exited toll on Side A
+[Time 1711] MINIBUS-6 joined queue on Side A (queue length = 14)
+[Time 1768] Ferry loaded TRUCK-3 (current load = 3/20)
+[Time 1768] CAR-3 started boarding on Side A
+[Time 1826] Ferry loaded CAR-3 (current load = 4/20)
+[Time 1827] CAR-6 started boarding on Side A
+[Time 1856] MINIBUS-7 is trying to return from Side A to Side B
+[Time 1857] MINIBUS-7 is waiting for toll on Side A
+[Time 1857] MINIBUS-7 entered toll on Side A
+[Time 1881] MINIBUS-3 is trying to return from Side A to Side B
+[Time 1881] MINIBUS-3 is waiting for toll on Side A
+[Time 1881] MINIBUS-3 entered toll on Side A
+[Time 1896] Ferry loaded CAR-6 (current load = 5/20)
+[Time 1896] CAR-10 started boarding on Side A
+[Time 1907] MINIBUS-7 exited toll on Side A
+[Time 1907] MINIBUS-7 joined queue on Side A (queue length = 12)
+[Time 1922] CAR-8 is trying to return from Side A to Side B
+[Time 1922] CAR-8 is waiting for toll on Side A
+[Time 1922] CAR-8 entered toll on Side A
+[Time 1971] CAR-8 exited toll on Side A
+[Time 1971] CAR-8 joined queue on Side A (queue length = 13)
+[Time 1976] Ferry loaded CAR-10 (current load = 6/20)
+[Time 1976] MINIBUS-9 started boarding on Side A
+[Time 1999] MINIBUS-3 exited toll on Side A
+[Time 1999] MINIBUS-3 joined queue on Side A (queue length = 13)
+[Time 2052] CAR-5 is trying to return from Side A to Side B
+[Time 2052] CAR-5 is waiting for toll on Side A
+[Time 2052] CAR-5 entered toll on Side A
+[Time 2053] Ferry loaded MINIBUS-9 (current load = 8/20)
+[Time 2053] TRUCK-7 started boarding on Side A
+[Time 2092] CAR-5 exited toll on Side A
+[Time 2092] CAR-5 joined queue on Side A (queue length = 13)
+[Time 2095] TRUCK-4 is trying to return from Side A to Side B
+[Time 2095] TRUCK-4 is waiting for toll on Side A
+[Time 2095] TRUCK-4 entered toll on Side A
+[Time 2100] Ferry loaded TRUCK-7 (current load = 11/20)
+[Time 2100] CAR-9 started boarding on Side A
+[Time 2153] TRUCK-4 exited toll on Side A
+[Time 2153] TRUCK-4 joined queue on Side A (queue length = 13)
+[Time 2162] Ferry loaded CAR-9 (current load = 12/20)
+[Time 2162] MINIBUS-5 started boarding on Side A
+[Time 2171] CAR-1 is trying to return from Side A to Side B
+[Time 2171] CAR-1 is waiting for toll on Side A
+[Time 2171] CAR-1 entered toll on Side A
+[Time 2241] Ferry loaded MINIBUS-5 (current load = 14/20)
+[Time 2241] TRUCK-5 started boarding on Side A
+[Time 2285] CAR-1 exited toll on Side A
+[Time 2285] CAR-1 joined queue on Side A (queue length = 12)
+[Time 2293] Ferry loaded TRUCK-5 (current load = 17/20)
+[Time 2294] MINIBUS-10 started boarding on Side A
+[Time 2349] TRUCK-1 is trying to return from Side A to Side B
+[Time 2349] TRUCK-1 is waiting for toll on Side A
+[Time 2349] TRUCK-1 entered toll on Side A
+[Time 2367] Ferry loaded MINIBUS-10 (current load = 19/20)
+[Time 2368] Ferry departed from Side A to Side B (load = 19, waitingA = 11, waitingB = 8)
+[Time 2426] TRUCK-1 exited toll on Side A
+[Time 2426] TRUCK-1 joined queue on Side A (queue length = 12)
+[Time 2654] Ferry arrived at Side B (unloading 10 vehicles)
+[Time 2723] TRUCK-3 unloaded on Side B
+[Time 2759] CAR-3 unloaded on Side B
+[Time 2815] CAR-6 unloaded on Side B
+[Time 2880] CAR-10 unloaded on Side B
+[Time 2911] MINIBUS-9 unloaded on Side B
+[Time 2949] TRUCK-3 is trying to return from Side B to Side A
+[Time 2949] TRUCK-3 is waiting for toll on Side B
+[Time 2949] TRUCK-3 entered toll on Side B
+[Time 2972] TRUCK-7 unloaded on Side B
+[Time 3006] CAR-9 unloaded on Side B
+[Time 3011] TRUCK-3 exited toll on Side B
+[Time 3011] TRUCK-3 joined queue on Side B (queue length = 9)
+[Time 3085] MINIBUS-5 unloaded on Side B
+[Time 3162] TRUCK-5 unloaded on Side B
+[Time 3167] MINIBUS-9 is trying to return from Side B to Side A
+[Time 3168] MINIBUS-9 is waiting for toll on Side B
+[Time 3168] MINIBUS-9 entered toll on Side B
+[Time 3210] TRUCK-7 is trying to return from Side B to Side A
+[Time 3210] TRUCK-7 is waiting for toll on Side B
+[Time 3210] TRUCK-7 entered toll on Side B
+[Time 3220] CAR-6 is trying to return from Side B to Side A
+[Time 3220] CAR-6 is waiting for toll on Side B
+[Time 3238] MINIBUS-10 unloaded on Side B
+[Time 3238] Unloading complete. Boarding opened on Side B
+[Time 3239] TRUCK-6 started boarding on Side B
+[Time 3285] MINIBUS-9 exited toll on Side B
+[Time 3285] MINIBUS-9 joined queue on Side B (queue length = 9)
+[Time 3285] CAR-6 entered toll on Side B
+[Time 3313] TRUCK-7 exited toll on Side B
+[Time 3314] TRUCK-7 joined queue on Side B (queue length = 10)
+[Time 3316] Ferry loaded TRUCK-6 (current load = 3/20)
+[Time 3316] CAR-12 started boarding on Side B
+[Time 3323] CAR-6 exited toll on Side B
+[Time 3323] CAR-6 joined queue on Side B (queue length = 10)
+[Time 3394] Ferry loaded CAR-12 (current load = 4/20)
+[Time 3394] CAR-4 started boarding on Side B
+[Time 3432] CAR-3 is trying to return from Side B to Side A
+[Time 3433] CAR-3 is waiting for toll on Side B
+[Time 3433] CAR-3 entered toll on Side B
+[Time 3444] Ferry loaded CAR-4 (current load = 5/20)
+[Time 3444] MINIBUS-8 started boarding on Side B
+[Time 3466] CAR-9 is trying to return from Side B to Side A
+[Time 3466] CAR-9 is waiting for toll on Side B
+[Time 3466] CAR-9 entered toll on Side B
+[Time 3467] CAR-3 exited toll on Side B
+[Time 3467] CAR-3 joined queue on Side B (queue length = 9)
+[Time 3470] CAR-10 is trying to return from Side B to Side A
+[Time 3470] CAR-10 is waiting for toll on Side B
+[Time 3470] CAR-10 entered toll on Side B
+[Time 3473] Ferry loaded MINIBUS-8 (current load = 7/20)
+[Time 3474] MINIBUS-1 started boarding on Side B
+[Time 3480] TRUCK-5 is trying to return from Side B to Side A
+[Time 3480] TRUCK-5 is waiting for toll on Side B
+[Time 3499] MINIBUS-10 is trying to return from Side B to Side A
+[Time 3500] MINIBUS-10 is waiting for toll on Side B
+[Time 3517] CAR-9 exited toll on Side B
+[Time 3517] CAR-9 joined queue on Side B (queue length = 9)
+[Time 3517] TRUCK-5 entered toll on Side B
+[Time 3539] MINIBUS-5 is trying to return from Side B to Side A
+[Time 3539] MINIBUS-5 is waiting for toll on Side B
+[Time 3553] Ferry loaded MINIBUS-1 (current load = 9/20)
+[Time 3554] TRUCK-8 started boarding on Side B
+[Time 3579] CAR-10 exited toll on Side B
+[Time 3580] CAR-10 joined queue on Side B (queue length = 9)
+[Time 3580] MINIBUS-10 entered toll on Side B
+[Time 3604] Ferry loaded TRUCK-8 (current load = 12/20)
+[Time 3605] MINIBUS-2 started boarding on Side B
+[Time 3616] TRUCK-5 exited toll on Side B
+[Time 3616] TRUCK-5 joined queue on Side B (queue length = 9)
+[Time 3616] MINIBUS-5 entered toll on Side B
+[Time 3663] Ferry loaded MINIBUS-2 (current load = 14/20)
+[Time 3663] CAR-2 started boarding on Side B
+[Time 3682] MINIBUS-10 exited toll on Side B
+[Time 3682] MINIBUS-10 joined queue on Side B (queue length = 9)
+[Time 3714] MINIBUS-5 exited toll on Side B
+[Time 3715] MINIBUS-5 joined queue on Side B (queue length = 10)
+[Time 3738] Ferry loaded CAR-2 (current load = 15/20)
+[Time 3739] TRUCK-3 started boarding on Side B
+[Time 3803] Ferry loaded TRUCK-3 (current load = 18/20)
+[Time 3804] MINIBUS-9 started boarding on Side B
+[Time 3857] Ferry loaded MINIBUS-9 (current load = 20/20)
+[Time 3857] Ferry departed from Side B to Side A (load = 20, waitingA = 12, waitingB = 8)
+[Time 4443] Ferry arrived at Side A (unloading 10 vehicles)
+[Time 4474] TRUCK-6 unloaded on Side A
+[Time 4553] CAR-12 unloaded on Side A
+[Time 4634] CAR-4 unloaded on Side A
+[Time 4676] MINIBUS-8 unloaded on Side A
+[Time 4739] MINIBUS-1 unloaded on Side A
+[Time 4796] TRUCK-8 unloaded on Side A
+[Time 4826] TRUCK-6 is trying to return from Side A to Side B
+[Time 4826] TRUCK-6 is waiting for toll on Side A
+[Time 4826] TRUCK-6 entered toll on Side A
+[Time 4843] MINIBUS-2 unloaded on Side A
+[Time 4854] CAR-12 is trying to return from Side A to Side B
+[Time 4854] CAR-12 is waiting for toll on Side A
+[Time 4854] CAR-12 entered toll on Side A
+[Time 4909] CAR-2 unloaded on Side A
+[Time 4939] TRUCK-6 exited toll on Side A
+[Time 4939] TRUCK-6 joined queue on Side A (queue length = 13)
+[Time 4945] TRUCK-3 unloaded on Side A
+[Time 4946] TRUCK-3 completed round trip (completed = 1/30)
+[Time 4969] CAR-12 exited toll on Side A
+[Time 4969] CAR-12 joined queue on Side A (queue length = 14)
+[Time 4996] MINIBUS-9 unloaded on Side A
+[Time 4996] Unloading complete. Boarding opened on Side A
+[Time 4996] MINIBUS-9 completed round trip (completed = 2/30)
+[Time 4996] MINIBUS-4 started boarding on Side A
+[Time 5049] MINIBUS-8 is trying to return from Side A to Side B
+[Time 5049] MINIBUS-8 is waiting for toll on Side A
+[Time 5050] MINIBUS-8 entered toll on Side A
+[Time 5057] Ferry loaded MINIBUS-4 (current load = 2/20)
+[Time 5057] CAR-7 started boarding on Side A
+[Time 5100] Ferry loaded CAR-7 (current load = 3/20)
+[Time 5100] TRUCK-2 started boarding on Side A
+[Time 5119] MINIBUS-8 exited toll on Side A
+[Time 5120] TRUCK-8 is trying to return from Side A to Side B
+[Time 5120] TRUCK-8 is waiting for toll on Side A
+[Time 5120] TRUCK-8 entered toll on Side A
+[Time 5120] MINIBUS-8 joined queue on Side A (queue length = 12)
+[Time 5166] TRUCK-8 exited toll on Side A
+[Time 5166] TRUCK-8 joined queue on Side A (queue length = 13)
+[Time 5168] Ferry loaded TRUCK-2 (current load = 6/20)
+[Time 5168] CAR-11 started boarding on Side A
+[Time 5217] Ferry loaded CAR-11 (current load = 7/20)
+[Time 5217] MINIBUS-6 started boarding on Side A
+[Time 5262] Ferry loaded MINIBUS-6 (current load = 9/20)
+[Time 5262] MINIBUS-7 started boarding on Side A
+[Time 5293] Ferry loaded MINIBUS-7 (current load = 11/20)
+[Time 5293] CAR-8 started boarding on Side A
+[Time 5297] CAR-4 is trying to return from Side A to Side B
+[Time 5297] CAR-4 is waiting for toll on Side A
+[Time 5297] CAR-4 entered toll on Side A
+[Time 5343] Ferry loaded CAR-8 (current load = 12/20)
+[Time 5344] MINIBUS-3 started boarding on Side A
+[Time 5349] MINIBUS-2 is trying to return from Side A to Side B
+[Time 5349] MINIBUS-2 is waiting for toll on Side A
+[Time 5349] MINIBUS-2 entered toll on Side A
+[Time 5350] CAR-4 exited toll on Side A
+[Time 5350] CAR-4 joined queue on Side A (queue length = 9)
+[Time 5374] Ferry loaded MINIBUS-3 (current load = 14/20)
+[Time 5375] CAR-5 started boarding on Side A
+[Time 5397] MINIBUS-2 exited toll on Side A
+[Time 5397] MINIBUS-2 joined queue on Side A (queue length = 9)
+[Time 5421] MINIBUS-1 is trying to return from Side A to Side B
+[Time 5421] MINIBUS-1 is waiting for toll on Side A
+[Time 5422] MINIBUS-1 entered toll on Side A
+[Time 5431] Ferry loaded CAR-5 (current load = 15/20)
+[Time 5431] TRUCK-4 started boarding on Side A
+[Time 5438] CAR-2 is trying to return from Side A to Side B
+[Time 5438] CAR-2 is waiting for toll on Side A
+[Time 5438] CAR-2 entered toll on Side A
+[Time 5466] MINIBUS-1 exited toll on Side A
+[Time 5467] MINIBUS-1 joined queue on Side A (queue length = 9)
+[Time 5491] Ferry loaded TRUCK-4 (current load = 18/20)
+[Time 5491] CAR-1 started boarding on Side A
+[Time 5554] CAR-2 exited toll on Side A
+[Time 5554] CAR-2 joined queue on Side A (queue length = 9)
+[Time 5570] Ferry loaded CAR-1 (current load = 19/20)
+[Time 5571] Ferry departed from Side A to Side B (load = 19, waitingA = 9, waitingB = 8)
+[Time 6065] Ferry arrived at Side B (unloading 11 vehicles)
+[Time 6142] MINIBUS-4 unloaded on Side B
+[Time 6188] CAR-7 unloaded on Side B
+[Time 6248] TRUCK-2 unloaded on Side B
+[Time 6248] TRUCK-2 completed round trip (completed = 3/30)
+[Time 6290] CAR-11 unloaded on Side B
+[Time 6290] CAR-11 completed round trip (completed = 4/30)
+[Time 6335] MINIBUS-6 unloaded on Side B
+[Time 6336] MINIBUS-6 completed round trip (completed = 5/30)
+[Time 6385] MINIBUS-7 unloaded on Side B
+[Time 6385] MINIBUS-7 completed round trip (completed = 6/30)
+[Time 6411] CAR-8 unloaded on Side B
+[Time 6412] CAR-8 completed round trip (completed = 7/30)
+[Time 6483] MINIBUS-3 unloaded on Side B
+[Time 6483] MINIBUS-3 completed round trip (completed = 8/30)
+[Time 6489] MINIBUS-4 is trying to return from Side B to Side A
+[Time 6489] MINIBUS-4 is waiting for toll on Side B
+[Time 6489] MINIBUS-4 entered toll on Side B
+[Time 6519] CAR-5 unloaded on Side B
+[Time 6519] CAR-5 completed round trip (completed = 9/30)
+[Time 6555] TRUCK-4 unloaded on Side B
+[Time 6555] TRUCK-4 completed round trip (completed = 10/30)
+[Time 6563] MINIBUS-4 exited toll on Side B
+[Time 6563] MINIBUS-4 joined queue on Side B (queue length = 9)
+[Time 6585] CAR-1 unloaded on Side B
+[Time 6585] Unloading complete. Boarding opened on Side B
+[Time 6585] CAR-1 completed round trip (completed = 11/30)
+[Time 6585] TRUCK-7 started boarding on Side B
+[Time 6663] Ferry loaded TRUCK-7 (current load = 3/20)
+[Time 6663] CAR-6 started boarding on Side B
+[Time 6704] Ferry loaded CAR-6 (current load = 4/20)
+[Time 6704] CAR-3 started boarding on Side B
+[Time 6710] CAR-7 is trying to return from Side B to Side A
+[Time 6710] CAR-7 is waiting for toll on Side B
+[Time 6711] CAR-7 entered toll on Side B
+[Time 6757] Ferry loaded CAR-3 (current load = 5/20)
+[Time 6758] CAR-9 started boarding on Side B
+[Time 6786] CAR-7 exited toll on Side B
+[Time 6786] CAR-7 joined queue on Side B (queue length = 6)
+[Time 6825] Ferry loaded CAR-9 (current load = 6/20)
+[Time 6825] CAR-10 started boarding on Side B
+[Time 6886] Ferry loaded CAR-10 (current load = 7/20)
+[Time 6886] TRUCK-5 started boarding on Side B
+[Time 6918] Ferry loaded TRUCK-5 (current load = 10/20)
+[Time 6918] MINIBUS-10 started boarding on Side B
+[Time 6966] Ferry loaded MINIBUS-10 (current load = 12/20)
+[Time 6966] MINIBUS-5 started boarding on Side B
+[Time 6992] Ferry loaded MINIBUS-5 (current load = 14/20)
+[Time 6992] MINIBUS-4 started boarding on Side B
+[Time 7036] Ferry loaded MINIBUS-4 (current load = 16/20)
+[Time 7036] CAR-7 started boarding on Side B
+[Time 7109] Ferry loaded CAR-7 (current load = 17/20)
+[Time 7110] Ferry departed from Side B to Side A (load = 17, waitingA = 9, waitingB = 0)
+[Time 7565] Ferry arrived at Side A (unloading 10 vehicles)
+[Time 7618] TRUCK-7 unloaded on Side A
+[Time 7618] TRUCK-7 completed round trip (completed = 12/30)
+[Time 7650] CAR-6 unloaded on Side A
+[Time 7650] CAR-6 completed round trip (completed = 13/30)
+[Time 7693] CAR-3 unloaded on Side A
+[Time 7693] CAR-3 completed round trip (completed = 14/30)
+[Time 7752] CAR-9 unloaded on Side A
+[Time 7752] CAR-9 completed round trip (completed = 15/30)
+[Time 7797] CAR-10 unloaded on Side A
+[Time 7797] CAR-10 completed round trip (completed = 16/30)
+[Time 7857] TRUCK-5 unloaded on Side A
+[Time 7857] TRUCK-5 completed round trip (completed = 17/30)
+[Time 7929] MINIBUS-10 unloaded on Side A
+[Time 7930] MINIBUS-10 completed round trip (completed = 18/30)
+[Time 7986] MINIBUS-5 unloaded on Side A
+[Time 7986] MINIBUS-5 completed round trip (completed = 19/30)
+[Time 8043] MINIBUS-4 unloaded on Side A
+[Time 8043] MINIBUS-4 completed round trip (completed = 20/30)
+[Time 8076] CAR-7 unloaded on Side A
+[Time 8076] Unloading complete. Boarding opened on Side A
+[Time 8076] CAR-7 completed round trip (completed = 21/30)
+[Time 8076] TRUCK-1 started boarding on Side A
+[Time 8131] Ferry loaded TRUCK-1 (current load = 3/20)
+[Time 8132] TRUCK-6 started boarding on Side A
+[Time 8197] Ferry loaded TRUCK-6 (current load = 6/20)
+[Time 8198] CAR-12 started boarding on Side A
+[Time 8234] Ferry loaded CAR-12 (current load = 7/20)
+[Time 8234] MINIBUS-8 started boarding on Side A
+[Time 8272] Ferry loaded MINIBUS-8 (current load = 9/20)
+[Time 8273] TRUCK-8 started boarding on Side A
+[Time 8319] Ferry loaded TRUCK-8 (current load = 12/20)
+[Time 8319] CAR-4 started boarding on Side A
+[Time 8362] Ferry loaded CAR-4 (current load = 13/20)
+[Time 8362] MINIBUS-2 started boarding on Side A
+[Time 8420] Ferry loaded MINIBUS-2 (current load = 15/20)
+[Time 8420] MINIBUS-1 started boarding on Side A
+[Time 8492] Ferry loaded MINIBUS-1 (current load = 17/20)
+[Time 8492] CAR-2 started boarding on Side A
+[Time 8533] Ferry loaded CAR-2 (current load = 18/20)
+[Time 8533] Ferry departed from Side A to Side B (load = 18, waitingA = 0, waitingB = 0)
+[Time 9179] Ferry arrived at Side B (unloading 9 vehicles)
+[Time 9245] TRUCK-1 unloaded on Side B
+[Time 9245] TRUCK-1 completed round trip (completed = 22/30)
+[Time 9277] TRUCK-6 unloaded on Side B
+[Time 9277] TRUCK-6 completed round trip (completed = 23/30)
+[Time 9328] CAR-12 unloaded on Side B
+[Time 9328] CAR-12 completed round trip (completed = 24/30)
+[Time 9396] MINIBUS-8 unloaded on Side B
+[Time 9396] MINIBUS-8 completed round trip (completed = 25/30)
+[Time 9448] TRUCK-8 unloaded on Side B
+[Time 9448] TRUCK-8 completed round trip (completed = 26/30)
+[Time 9513] CAR-4 unloaded on Side B
+[Time 9513] CAR-4 completed round trip (completed = 27/30)
+[Time 9592] MINIBUS-2 unloaded on Side B
+[Time 9592] MINIBUS-2 completed round trip (completed = 28/30)
+[Time 9632] MINIBUS-1 unloaded on Side B
+[Time 9633] MINIBUS-1 completed round trip (completed = 29/30)
+[Time 9698] CAR-2 unloaded on Side B
+[Time 9698] Unloading complete. Boarding opened on Side B
+[Time 9698] CAR-2 completed round trip (completed = 30/30)
+[Time 9698] Ferry thread finished
+
+===== STATISTICS =====
+Total simulation time: 9.698 seconds
+Vehicles completed: 30/30
+Average waiting time per vehicle: 4582.77 ms
+Average waiting time per boarding: 2291.38 ms
+Maximum waiting time: 5650 ms
+Number of ferry trips: 6
+Ferry utilization ratio: 0.933
+======================
